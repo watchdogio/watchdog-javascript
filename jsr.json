@@ -1,0 +1,13 @@
+{
+  "name": "@watchdogio/javascript",
+  "version": "0.1.0",
+  "license": "UNLICENSED",
+  "exports": "./watchdog.mjs",
+  "publish": {
+    "include": [
+      "README.md",
+      "watchdog.mjs",
+      "watchdog.d.mts"
+    ]
+  }
+}

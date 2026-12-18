@@ -1,0 +1,29 @@
+{
+  "name": "@watchdogio/javascript",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Consent-driven Watchdog analytics for browsers, workers and Node.js",
+  "homepage": "https://watchdog.io/docs/native-apps",
+  "repository": "github:watchdogio/watchdog-javascript",
+  "author": "Watchdog.io",
+  "engines": {
+    "node": ">=20"
+  },
+  "exports": {
+    ".": {
+      "types": "./watchdog.d.mts",
+      "default": "./watchdog.mjs"
+    }
+  },
+  "types": "./watchdog.d.mts",
+  "files": [
+    "watchdog.mjs",
+    "watchdog.d.mts"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "scripts": {
+    "test": "node test.mjs"
+  }
+}
