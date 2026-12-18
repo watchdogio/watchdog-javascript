@@ -1,11 +1,12 @@
 {
   "name": "@watchdogio/javascript",
-  "version": "0.1.0",
-  "license": "UNLICENSED",
+  "version": "0.1.1",
+  "license": "MIT",
   "exports": "./watchdog.mjs",
   "publish": {
     "include": [
       "README.md",
+      "LICENSE",
       "watchdog.mjs",
       "watchdog.d.mts"
     ]
